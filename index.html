@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bee Convert — All-in-One Offline File Converter</title>
+  <style>
+    :root {
+      --bg: #121217;
+      --card: #1b1b23;
+      --border: #2c2b3a;
+      --accent: #6c63ff;
+      --gold: #eab308;
+      --text: #f4f4f6;
+      --muted: #a1a1b5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #231f3a 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .container { max-width: 960px; margin: 0 auto; padding: 56px 24px 80px; }
+    .hero { text-align: center; padding: 24px 0 48px; }
+    .logo {
+      width: 96px; height: 96px; border-radius: 22px;
+      box-shadow: 0 12px 36px rgba(234, 179, 8, 0.25);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 2.8rem; font-weight: 800; letter-spacing: -0.02em; }
+    h1 span { color: var(--gold); }
+    .tagline { color: var(--muted); font-size: 1.15rem; margin: 12px auto 30px; max-width: 600px; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 28px; border-radius: 12px; font-weight: 700;
+      text-decoration: none; font-size: 1rem; transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.95; }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), #f59e0b); color: #14120d; }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .meta { margin-top: 14px; font-size: 0.88rem; color: var(--muted); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #fff; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    footer {
+      text-align: center; margin-top: 64px; color: var(--muted); font-size: 0.88rem;
+      border-top: 1px solid var(--border); padding-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img src="bee_logo.png" alt="Bee Convert Logo" class="logo" />
+      <h1><span>Bee</span> Convert</h1>
+      <p class="tagline">
+        Fast, private, 100% offline all-in-one file converter for Windows.
+        Drag, drop, and convert videos, audio, images, PDFs, Office documents, and spreadsheets in seconds.
+      </p>
+      <div class="cta-row">
+        <!-- Replace YOUR_USERNAME with your GitHub username -->
+        <a class="btn btn-primary" href="https://github.com/YOUR_USERNAME/bee-convert/releases/latest">
+          ⬇ Download for Windows (.exe)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/YOUR_USERNAME/bee-convert">
+          View on GitHub
+        </a>
+      </div>
+      <p class="meta">Windows 10 / 11 (64-bit) • Free &amp; Offline • No file uploads</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>🖼 Images</h3>
+        <p>Convert PNG, JPG, WEBP, BMP, ICO, GIF, TIFF, and PDF with quality &amp; compression controls.</p>
+      </div>
+      <div class="card">
+        <h3>🎬 Video &amp; Audio</h3>
+        <p>Convert MP4, MKV, MOV, AVI, WEBM, GIF, and extract audio to MP3, WAV, M4A, OGG, FLAC.</p>
+      </div>
+      <div class="card">
+        <h3>📄 Documents &amp; PDF</h3>
+        <p>Convert PDF to DOCX, TXT, PNG/JPG, plus Word, PowerPoint, and text files straight to PDF.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ Presets &amp; Watch Folders</h3>
+        <p>1-click conversion presets, automatic watch folders, batch processing, and dark themes.</p>
+      </div>
+    </section>
+
+    <footer>
+      Bee Convert v1.0 • Built for fast offline file conversion on Windows.
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+PySide6
+Pillow
+imageio-ffmpeg
+pypdf
+pypdfium2
+python-docx
+pdf2docx
+openpyxl
+fpdf2
+cryptography
+qrcode[pil]
+PyYAML
+pyinstaller
